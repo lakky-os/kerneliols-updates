@@ -3,7 +3,7 @@
   "version": "1.6.5",
   "date": "2026-12-28",
   "notes": "Восстановление «как в 1.6.1»: zstd (обновления работают), блокнот, приложение настроек kernelli-settings, иконки в меню, все старые обои. Обновление доступно системам 1.6.5+; системам 1.6.2–1.6.4 нужен новый ISO 1.6.5 (без zstd пакет не распакуется).",
-  "min_version": "1.6.5",
+  "min_version": "1.6.6",
   "url": "https://github.com/lakky-os/kerneliols-updates/releases/download/v1.6.5/kerneliols-update-1.6.5.tar.zst",
   "sha256": "e4183c430f80abdda300ee6eee49ca6e98ad60865b03ae103c04642633aa82e6"
 }
